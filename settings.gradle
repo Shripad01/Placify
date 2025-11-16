@@ -1,0 +1,8 @@
+rootProject.name = 'vibecode'
+
+include 'modules:auth'
+include 'modules:gate'
+include 'modules:interview'
+include 'modules:coding'
+include 'modules:submission'
+include 'modules:aiHelper'
